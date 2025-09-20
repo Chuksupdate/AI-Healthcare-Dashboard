@@ -1,0 +1,4 @@
+langchain
+dotenv
+streamlit
+google-generativeai
