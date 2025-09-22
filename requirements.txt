@@ -2,3 +2,6 @@ langchain
 dotenv
 streamlit
 google-generativeai
+langchain-google-genai
+langchain-community
+
